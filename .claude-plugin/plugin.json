@@ -1,0 +1,26 @@
+{
+  "name": "design",
+  "displayName": "Design",
+  "version": "0.2.0",
+  "description": "Design, restyle or review UI with a short loop: choose a taste before building, keep tokens in CSS variables, check Playwright screenshots on phone and desktop, fix. Usability rules and 22 ready tastes (Blueprint, Playful, Elegant, Swiss, Bauhaus, Pixel art and more).",
+  "author": {
+    "name": "Jindra Regál",
+    "url": "https://jindraregal.com"
+  },
+  "homepage": "https://skills.jindraregal.com/design",
+  "repository": "https://github.com/jindraregal/design-skill",
+  "license": "MIT",
+  "supportUrl": "https://github.com/jindraregal/design-skill/issues",
+  "documentationUrl": "https://github.com/jindraregal/design-skill#readme",
+  "keywords": [
+    "claude-code",
+    "design",
+    "ui",
+    "ux",
+    "css",
+    "design-tokens",
+    "playwright",
+    "accessibility",
+    "agent-skills"
+  ]
+}

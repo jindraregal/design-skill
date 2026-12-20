@@ -1,0 +1,36 @@
+{
+  "name": "jindraregal",
+  "description": "Claude Code plugins by Jindra Regál",
+  "owner": {
+    "name": "jindraregal",
+    "url": "https://github.com/jindraregal"
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./",
+      "version": "0.2.0",
+      "description": "Design, restyle or review UI with a short loop: choose a taste before building, keep tokens in CSS variables, check Playwright screenshots on phone and desktop, fix. Usability rules and 22 ready tastes (Blueprint, Playful, Elegant, Swiss, Bauhaus, Pixel art and more).",
+      "category": "design",
+      "tags": [
+        "design",
+        "ui",
+        "ux"
+      ]
+    },
+    {
+      "name": "analyse-bottleneck",
+      "source": {
+        "source": "github",
+        "repo": "jindraregal/analyse-bottleneck"
+      },
+      "version": "0.5.10",
+      "description": "Shows where the time and quota of your Claude Code agent runs went (tests, builds, deploys, polling, model time, waiting for you), from local transcripts, with ranked fixes.",
+      "category": "observability",
+      "tags": [
+        "observability",
+        "performance"
+      ]
+    }
+  ]
+}

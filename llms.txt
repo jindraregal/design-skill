@@ -1,0 +1,12 @@
+# design
+
+> design is a free, open-source Claude Code plugin and Agent Skill for designing, restyling and reviewing user interfaces: a short loop (choose a taste, tokens in CSS variables, Playwright screenshots on phone and desktop, fix), usability rules and 22 tastes. MIT licensed. Author: Jindra Regál.
+
+Install: `claude plugin marketplace add jindraregal/design-skill` then `claude plugin install design@jindraregal`, or `npx skills add jindraregal/design-skill`.
+
+## Docs
+
+- [README](https://github.com/jindraregal/design-skill/blob/main/README.md)
+- [SKILL.md](https://github.com/jindraregal/design-skill/blob/main/SKILL.md)
+- [Tastes](https://github.com/jindraregal/design-skill/blob/main/tastes/index.md)
+- [Demo: one game, four tastes](https://kapr.jindraregal.com/4/)

@@ -6,7 +6,9 @@ For anyone who asks Claude Code for a web page, app screen, dashboard or small g
 
 ## See it
 
-The same Christmas mini-game, built from one spec by four agents, each with a different taste from this skill (Blueprint, Playful, Elegant, Illustrated warm): **[kapr.jindraregal.com/4](https://kapr.jindraregal.com/4/)**. Same rules and text, four very different games.
+The same Christmas mini-game, built from one spec by four agents, each told a different taste (Blueprint, Playful, Elegant, Illustrated): **[kapr.jindraregal.com/4](https://kapr.jindraregal.com/4/)**. Same rules and text, four very different games. The games were made with an earlier, private draft of these tastes; the tastes in this repo are written again from scratch, so your results will not match them exactly.
+
+Why taste matters when an agent builds the page, and how the experiment went: [Taste is the default you forgot to change](https://jindraregal.com/blog/taste-is-the-default-you-forgot-to-change).
 
 ## Install
 

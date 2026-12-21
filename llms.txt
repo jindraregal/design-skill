@@ -10,3 +10,4 @@ Install: `claude plugin marketplace add jindraregal/design-skill` then `claude p
 - [SKILL.md](https://github.com/jindraregal/design-skill/blob/main/SKILL.md)
 - [Tastes](https://github.com/jindraregal/design-skill/blob/main/tastes/index.md)
 - [Demo: one game, four tastes](https://kapr.jindraregal.com/4/)
+- [Blog: Taste is the default you forgot to change](https://jindraregal.com/blog/taste-is-the-default-you-forgot-to-change)
